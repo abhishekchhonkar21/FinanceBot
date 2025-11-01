@@ -1,0 +1,35 @@
+# Core Framework
+fastapi==0.120.4
+uvicorn[standard]==0.38.0
+pydantic==2.12.3
+pydantic-settings==2.11.0
+
+# Google Services
+google-auth==2.41.1
+google-auth-oauthlib==1.2.3
+google-auth-httplib2==0.2.1
+google-api-python-client==2.186.0
+gspread==6.2.1
+
+# AI/LLM Providers
+google-generativeai==0.8.5
+openai==2.6.1
+
+# Database
+motor==3.7.1  # Async MongoDB driver
+pymongo==4.15.3
+
+# Utilities
+python-dotenv==1.2.1
+python-multipart==0.0.20
+aiofiles==25.1.0
+
+# CORS & Security
+python-jose[cryptography]==3.5.0
+passlib[bcrypt]==1.7.4
+
+# Date handling
+python-dateutil==2.9.0.post0
+
+# HTTP requests
+httpx==0.28.1

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finance Manager AI</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h1>💰 Finance Manager</h1>
+                <p class="subtitle">AI-Powered</p>
+            </div>
+
+            <div class="sessions-section">
+                <div class="section-header">
+                    <h3>Chat Sessions</h3>
+                    <button id="newSessionBtn" class="icon-btn" title="New Session">+</button>
+                </div>
+                <div id="sessionsList" class="sessions-list">
+                    <!-- Sessions will be loaded here -->
+                </div>
+            </div>
+
+            <div class="quick-actions">
+                <h3>Quick Actions</h3>
+                <button class="action-btn" data-action="expense">
+                    <span>📤</span> Log Expense
+                </button>
+                <button class="action-btn" data-action="income">
+                    <span>📥</span> Log Income
+                </button>
+                <button class="action-btn" data-action="budget">
+                    <span>💵</span> Set Budget
+                </button>
+                <button class="action-btn" data-action="goal">
+                    <span>🎯</span> Add Goal
+                </button>
+                <button class="action-btn" data-action="insights">
+                    <span>📊</span> View Insights
+                </button>
+            </div>
+        </aside>
+
+        <!-- Main Chat Area -->
+        <main class="chat-area">
+            <div class="chat-header">
+                <h2>Chat</h2>
+                <div class="header-actions">
+                    <span id="currentSession" class="session-badge">New Session</span>
+                    <button id="deleteSessionBtn" class="icon-btn" title="Delete Session">🗑️</button>
+                </div>
+            </div>
+
+            <div id="chatMessages" class="chat-messages">
+                <div class="welcome-message">
+                    <h2>👋 Welcome to Finance Manager AI!</h2>
+                    <p>I can help you manage your finances. Try saying:</p>
+                    <ul>
+                        <li>"I spent 500 on groceries today"</li>
+                        <li>"I got my salary of 50000"</li>
+                        <li>"Set a budget of 10000 for food this month"</li>
+                        <li>"Show me this month's summary"</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="chat-input-area">
+                <textarea 
+                    id="messageInput" 
+                    placeholder="Type your message... (e.g., 'I spent 200 on food')"
+                    rows="1"
+                ></textarea>
+                <button id="sendBtn" class="send-btn">Send</button>
+            </div>
+        </main>
+
+        <!-- Insights Panel -->
+        <aside class="insights-panel">
+            <h2>📊 This Month</h2>
+            <div id="insightsContent" class="insights-content">
+                <div class="insight-card loading">
+                    <p>Loading insights...</p>
+                </div>
+            </div>
+
+            <div class="stats-grid" id="statsGrid">
+                <!-- Stats will be loaded here -->
+            </div>
+        </aside>
+    </div>
+
+    <!-- Loading Overlay -->
+    <div id="loadingOverlay" class="loading-overlay hidden">
+        <div class="spinner"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
